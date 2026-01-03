@@ -1,0 +1,606 @@
+/* ═══════════════════════════════════════════════════════════════════════════════
+   PLAYFUL VOTING-THEMED ANIMATIONS
+   ═══════════════════════════════════════════════════════════════════════════════ */
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   ENTRANCE ANIMATIONS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes bounceIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.3);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.05);
+    }
+    70% {
+        transform: scale(0.9);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   VOTING-SPECIFIC ANIMATIONS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+@keyframes ballotDrop {
+    0% {
+        opacity: 0;
+        transform: translateY(-100px) rotateZ(-15deg);
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) rotateZ(0deg);
+    }
+}
+
+@keyframes checkMarkAnimation {
+    0% {
+        stroke-dashoffset: 50;
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        stroke-dashoffset: 0;
+        opacity: 1;
+    }
+}
+
+@keyframes voteConfetti {
+    0% {
+        transform: translateY(0) rotateZ(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100px) rotateZ(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes ballotBoxShake {
+    0%, 100% {
+        transform: translateX(0) rotateZ(-1deg);
+    }
+    25% {
+        transform: translateX(-5px) rotateZ(-2deg);
+    }
+    50% {
+        transform: translateX(5px) rotateZ(2deg);
+    }
+    75% {
+        transform: translateX(-3px) rotateZ(-1deg);
+    }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   INTERACTIVE ANIMATIONS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.7;
+    }
+}
+
+@keyframes glow {
+    0%, 100% {
+        box-shadow: 0 0 5px rgba(38, 99, 235, 0.3);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(38, 99, 235, 0.6);
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes swing {
+    0%, 100% {
+        transform: rotateZ(0deg);
+    }
+    25% {
+        transform: rotateZ(-5deg);
+    }
+    75% {
+        transform: rotateZ(5deg);
+    }
+}
+
+@keyframes wiggle {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(-5px);
+    }
+    75% {
+        transform: translateX(5px);
+    }
+}
+
+@keyframes spin {
+    from {
+        transform: rotateZ(0deg);
+    }
+    to {
+        transform: rotateZ(360deg);
+    }
+}
+
+@keyframes spinReverse {
+    from {
+        transform: rotateZ(360deg);
+    }
+    to {
+        transform: rotateZ(0deg);
+    }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   BUTTON ANIMATIONS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+@keyframes buttonHover {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-3px);
+    }
+}
+
+@keyframes buttonPress {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes expandWidth {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   CARD ANIMATIONS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+@keyframes cardHover {
+    0% {
+        transform: translateY(0) scale(1);
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+    100% {
+        transform: translateY(-8px) scale(1.02);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+    }
+}
+
+@keyframes cardFlip {
+    0% {
+        transform: rotateY(0deg);
+    }
+    100% {
+        transform: rotateY(360deg);
+    }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   LOADER ANIMATIONS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+@keyframes loadingBounce {
+    0%, 100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    50% {
+        transform: translateY(-20px);
+        opacity: 0.6;
+    }
+}
+
+@keyframes rotateBorder {
+    0% {
+        border-top-color: transparent;
+        border-right-color: transparent;
+    }
+    100% {
+        border-top-color: #2563eb;
+        border-right-color: #2563eb;
+    }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   TEXT ANIMATIONS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+@keyframes typeWriter {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes textGlow {
+    0%, 100% {
+        text-shadow: 0 0 10px rgba(38, 99, 235, 0.5);
+    }
+    50% {
+        text-shadow: 0 0 20px rgba(38, 99, 235, 1);
+    }
+}
+
+@keyframes popIn {
+    0% {
+        transform: scale(0) rotate(-180deg);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1) rotate(0deg);
+        opacity: 1;
+    }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   UTILITY ANIMATION CLASSES
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.animate-slide-in-down {
+    animation: slideInDown 0.6s ease-out;
+}
+
+.animate-slide-in-up {
+    animation: slideInUp 0.6s ease-out;
+}
+
+.animate-slide-in-left {
+    animation: slideInLeft 0.6s ease-out;
+}
+
+.animate-slide-in-right {
+    animation: slideInRight 0.6s ease-out;
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.6s ease-out;
+}
+
+.animate-scale-in {
+    animation: scaleIn 0.6s ease-out;
+}
+
+.animate-bounce-in {
+    animation: bounceIn 0.8s ease-out;
+}
+
+.animate-pulse {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.animate-glow {
+    animation: glow 2s ease-in-out infinite;
+}
+
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+.animate-swing {
+    animation: swing 2s ease-in-out infinite;
+}
+
+.animate-wiggle {
+    animation: wiggle 0.5s ease-in-out infinite;
+}
+
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+.animate-spin-reverse {
+    animation: spinReverse 1s linear infinite;
+}
+
+.animate-ballot-drop {
+    animation: ballotDrop 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.animate-ballot-box-shake {
+    animation: ballotBoxShake 0.5s ease-in-out;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   COMPONENT-SPECIFIC ANIMATIONS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+/* Header Animation */
+.header {
+    animation: slideInDown 0.6s ease-out;
+}
+
+/* Cards Animation */
+.card,
+.stat-card,
+.candidate-card,
+.election-card {
+    animation: slideInUp 0.6s ease-out;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card:hover,
+.stat-card:hover,
+.candidate-card:hover,
+.election-card:hover {
+    animation: cardHover 0.4s ease-out forwards;
+}
+
+/* Button Hover Effect */
+.btn,
+button {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.btn:hover,
+button:hover {
+    animation: buttonHover 0.3s ease-out forwards;
+}
+
+.btn:active,
+button:active {
+    animation: buttonPress 0.2s ease-out;
+}
+
+/* Vote Button Success Animation */
+.btn-vote-success {
+    animation: ballotDrop 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55),
+              ballot-box-shake 0.5s 0.8s ease-in-out;
+}
+
+/* Form Input Animation */
+input:focus,
+textarea:focus,
+select:focus {
+    animation: glow 0.6s ease-out;
+}
+
+/* Stat Numbers Animation */
+.stat-number {
+    animation: popIn 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Modal/Dialog Entrance */
+.modal,
+.dialog {
+    animation: scaleIn 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Loading Spinner */
+.spinner {
+    animation: spin 1s linear infinite;
+}
+
+.spinner-reverse {
+    animation: spinReverse 1s linear infinite;
+}
+
+/* Notification/Alert Animation */
+.alert,
+.notification,
+.toast {
+    animation: slideInRight 0.4s ease-out;
+}
+
+.alert-exit {
+    animation: slideInRight 0.4s ease-out reverse;
+}
+
+/* Badge Animation */
+.badge {
+    animation: popIn 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Tab Animation */
+.tab-btn {
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.tab-btn.active::after {
+    animation: expandWidth 0.3s ease-out;
+}
+
+/* List Item Stagger Animation */
+.list-item,
+tbody tr,
+.item {
+    animation: slideInLeft 0.5s ease-out;
+}
+
+.list-item:nth-child(1) { animation-delay: 0.05s; }
+.list-item:nth-child(2) { animation-delay: 0.1s; }
+.list-item:nth-child(3) { animation-delay: 0.15s; }
+.list-item:nth-child(4) { animation-delay: 0.2s; }
+.list-item:nth-child(5) { animation-delay: 0.25s; }
+.list-item:nth-child(n+6) { animation-delay: 0.3s; }
+
+tbody tr:nth-child(1) { animation-delay: 0.05s; }
+tbody tr:nth-child(2) { animation-delay: 0.1s; }
+tbody tr:nth-child(3) { animation-delay: 0.15s; }
+tbody tr:nth-child(4) { animation-delay: 0.2s; }
+tbody tr:nth-child(5) { animation-delay: 0.25s; }
+
+/* Icon Animation */
+.icon {
+    transition: all 0.3s ease;
+}
+
+.icon:hover {
+    animation: swing 0.6s ease-in-out;
+}
+
+/* Success Checkmark Animation */
+.checkmark {
+    stroke-dasharray: 50;
+    animation: checkMarkAnimation 0.6s ease-out forwards;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   PAGE TRANSITION ANIMATIONS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+@keyframes pageEnter {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pageExit {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+}
+
+.page-transition-enter {
+    animation: pageEnter 0.4s ease-out;
+}
+
+.page-transition-exit {
+    animation: pageExit 0.4s ease-out;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   RESPONSIVE ANIMATION ADJUSTMENTS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .card:hover,
+    .stat-card:hover,
+    .candidate-card:hover,
+    .election-card:hover {
+        animation: none;
+        transform: none;
+    }
+}

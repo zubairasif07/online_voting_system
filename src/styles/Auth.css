@@ -1,0 +1,443 @@
+/* Compact Auth page styles */
+.auth-page {
+    min-height: calc(100vh - 72px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+    animation: fadeIn 0.6s ease-out;
+}
+
+.auth-container {
+    background: white;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 420px;
+    position: relative;
+    overflow: hidden;
+    animation: scaleIn 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.auth-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    animation: expandWidth 0.6s ease-out;
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 1rem;
+    animation: slideInDown 0.45s ease-out;
+}
+
+.auth-title {
+    color: #1e293b;
+    font-size: 1.4rem;
+    margin-bottom: 0.25rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: popIn 0.45s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.auth-subtitle {
+    color: #64748b;
+    font-size: 0.9rem;
+    animation: fadeIn 0.6s ease-out 0.15s both;
+}
+
+/* Role Selector */
+.role-selector {
+    display: grid;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+}
+
+.role-card {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.6rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    animation: slideInUp 0.45s ease-out;
+}
+
+.role-card:nth-child(2) {
+    animation-delay: 0.06s;
+}
+
+.role-card:nth-child(3) {
+    animation-delay: 0.12s;
+}
+
+.role-card:hover {
+    border-color: #667eea;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.12);
+}
+
+.role-card.selected {
+    border-color: #667eea;
+    background: linear-gradient(135deg, #667eea10 0%, #764ba210 100%);
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.role-icon {
+    font-size: 1.1rem;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 50%;
+    color: white;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.role-card:hover .role-icon {
+    animation: swing 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.role-info {
+    padding: 0.6rem;
+    flex: 1;
+}
+
+.role-title {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.15rem;
+    color: #1e293b;
+    transition: color 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.role-card:hover .role-title {
+    color: #667eea;
+}
+
+.role-description {
+    font-size: 0.8rem;
+    color: #64748b;
+    transition: color 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.role-card:hover .role-description {
+    color: #667eea;
+}
+
+.selected-indicator {
+    width: 24px;
+    height: 24px;
+    background: #10b981;
+    color: white;
+    font-size: 0.875rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: popIn 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.auth-tabs {
+    display: flex;
+    gap: 0;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 0.5rem;
+    border: none;
+    background: none;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #64748b;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+.tab-btn:hover { color: #667eea; }
+
+.tab-btn.active { color: #667eea; }
+
+.tab-btn.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #667eea;
+    animation: expandWidth 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+/* Auth Forms */
+.auth-form {
+    animation: slideInUp 0.6s ease-out;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+    animation: fadeIn 0.6s ease-out;
+}
+
+.form-group:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.form-group:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.form-group:nth-child(4) {
+    animation-delay: 0.3s;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #1e293b;
+    transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.form-input {
+    width: 100%;
+    padding: 0.6rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    background: white;
+}
+
+.form-input:hover {
+    border-color: #cbd5e1;
+    background: #f8fafc;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.15), 0 0 20px rgba(102, 126, 234, 0.2);
+    transform: translateY(-2px);
+    animation: glow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.form-hint {
+    display: block;
+    margin-top: 0.25rem;
+    font-size: 0.75rem;
+    color: #64748b;
+    animation: fadeIn 0.4s ease-out 0.3s both;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 0.85rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    animation: slideInUp 0.6s ease-out 0.25s both;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.25);
+}
+
+.submit-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.submit-btn:hover:not(:disabled)::before {
+    left: 100%;
+}
+
+.submit-btn:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(102, 126, 234, 0.4);
+}
+
+.submit-btn:active:not(:disabled) {
+    transform: translateY(-1px);
+}
+
+.submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Messages */
+.error-message {
+    padding: 1rem;
+    background: #fee2e2;
+    color: #dc2626;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    border-left: 4px solid #dc2626;
+    animation: slideInRight 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    position: relative;
+    overflow: hidden;
+}
+
+.error-message::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 3px;
+    background: linear-gradient(180deg, #dc2626, transparent);
+    animation: expandWidth 0.8s ease-out;
+}
+
+.success-message {
+    padding: 1rem;
+    background: #d1fae5;
+    color: #059669;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    border-left: 4px solid #059669;
+    animation: slideInRight 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.success-message::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 3px;
+    background: linear-gradient(180deg, #059669, transparent);
+    animation: expandWidth 0.8s ease-out;
+}
+
+.success-message::after {
+    content: '✓';
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.5rem;
+    animation: popIn 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+    20%, 40%, 60%, 80% { transform: translateX(5px); }
+}
+
+.form-footer {
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+.form-help, .terms-text {
+    font-size: 0.875rem;
+    color: #64748b;
+}
+
+.form-help a, .terms-text a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+.form-help a::after, .terms-text a::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #667eea;
+    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.form-help a:hover::after, .terms-text a:hover::after {
+    width: 100%;
+}
+
+/* Auth Info */
+.auth-info {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e2e8f0;
+    animation: slideInUp 0.8s ease-out 0.5s both;
+}
+
+.info-text {
+    text-align: center;
+    color: #64748b;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.info-text a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+    transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.info-text a:hover {
+    color: #764ba2;
+}
+
+@media (max-width: 576px) {
+    .auth-container {
+        padding: 2rem 1.5rem;
+    }
+    
+    .auth-title {
+        font-size: 1.8rem;
+    }
+    
+    .role-card {
+        padding: 1rem;
+        animation-duration: 0.4s;
+    }
+    
+    .role-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+    }
+    
+    .submit-btn {
+        animation-duration: 0.6s;
+        animation-delay: 0.3s;
+    }
+}

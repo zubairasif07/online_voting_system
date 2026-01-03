@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#667eea" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#764ba2" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f0f9ff" stop-opacity="0.06"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="24" result="b"/>
+      <feBlend in="SourceGraphic" in2="b"/> 
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#g1)" />
+  <g opacity="0.35" filter="url(#soft)">
+    <circle cx="300" cy="200" r="220" fill="#ffffff" />
+    <circle cx="1300" cy="120" r="180" fill="#ffffff" />
+    <circle cx="1200" cy="700" r="260" fill="#ffffff" />
+  </g>
+
+  <g transform="translate(120,160) scale(1.2)" opacity="0.95">
+    <!-- Ballot box -->
+    <rect x="560" y="200" width="280" height="180" rx="12" ry="12" fill="url(#g2)" stroke="#ffffff" stroke-opacity="0.18"/>
+    <rect x="600" y="160" width="200" height="40" rx="6" ry="6" fill="#ffffff" opacity="0.12"/>
+    <rect x="660" y="230" width="120" height="6" rx="3" fill="#667eea"/>
+
+    <!-- Ballot paper -->
+    <rect x="660" y="120" width="120" height="80" rx="6" ry="6" fill="#ffffff" opacity="0.95" transform="rotate(8 720 160)"/>
+    <rect x="680" y="140" width="80" height="10" rx="5" fill="#764ba2" opacity="0.95" transform="rotate(8 720 145)"/>
+    <rect x="680" y="160" width="80" height="10" rx="5" fill="#667eea" opacity="0.9" transform="rotate(8 720 165)"/>
+
+    <!-- Decorative check marks -->
+    <path d="M560 420 l40 40 l90 -110" stroke="#ffffff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.06"/>
+    <path d="M680 380 l20 20 l50 -60" stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.06"/>
+  </g>
+
+  <!-- Subtle grid pattern for texture -->
+  <g opacity="0.04" fill="#ffffff">
+    <circle cx="80" cy="80" r="2" />
+    <circle cx="240" cy="80" r="2" />
+    <circle cx="400" cy="80" r="2" />
+    <circle cx="560" cy="80" r="2" />
+    <circle cx="720" cy="80" r="2" />
+    <circle cx="880" cy="80" r="2" />
+    <circle cx="1040" cy="80" r="2" />
+    <circle cx="1200" cy="80" r="2" />
+  </g>
+
+</svg>
